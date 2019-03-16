@@ -1,7 +1,7 @@
 The HSF format is a model format that is used in several Hudson Soft games including *Mario Party 4-8*, *Calling*, and *Hudson Selection Volume 4: Adventure Island* but not limited to the listed games. The format is organized as a header followed by an array of sections
 
 ## Header
-The format starts with a 8-byte magic word that reads “HSFV037” terminated with a null byte. The section information then immediately follows with each section being described with a 4-byte offset and a 4-byte integer that is usually used for a count but is also used to describe the presence of certain sections. 
+The format starts with a 8-byte magic word that reads “HSFV037” terminated with a null byte. The section information then immediately follows with each section being described with a 4-byte offset and a 4-byte integer that is usually used for a count but is also used to describe the presence of certain sections. Sections should be skipped if they have a count of 0.
 
 
 ```c
